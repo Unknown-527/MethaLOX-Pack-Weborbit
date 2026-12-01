@@ -23,3 +23,8 @@ v2.0(beta release)-
 - Changed appearance of Eagle, Eagle Vacuum, Cryo, BE 4 Engines sligtly
 - Renamed Eagle Vacuum to EVAC
 - Renamed Cryo Engine to Pyro Engine
+
+v2.1(changes for Weborbit 2)-
+- Removed Methalox fuel tanks due to addition to basegame.
+- Added "1" marking on Eagle engines
+- Added stripes on EVAC extension
