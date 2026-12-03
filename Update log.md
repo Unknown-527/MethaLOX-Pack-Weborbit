@@ -28,3 +28,4 @@ v2.1(changes for Weborbit 2)-
 - Removed Methalox fuel tanks due to addition to basegame.
 - Added "1" marking on Eagle engines
 - Added stripes on EVAC extension
+- Changed flame blur level
